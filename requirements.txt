@@ -38,6 +38,9 @@ tiktoken==0.7.0
 # Error handling
 tenacity==8.5.0
 
+# Architecture Center scraping (architecture-advisor)
+beautifulsoup4>=4.12.3
+
 # Image library
 Pillow==11.1.0
 
